@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TWH Launcher</string>
+    <string name="brand_name">TWH ORG</string>
+    <string name="brand_sub">The World Hackers Organisation</string>
+    <string name="tagline">Your Phone. Your Command. Your Intelligence.</string>
+    <string name="ai_assistant_name">MYRA</string>
+    <string name="wake_response">Yes sir, how can I help you?</string>
+</resources>

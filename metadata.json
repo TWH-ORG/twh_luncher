@@ -1,0 +1,6 @@
+{
+  "name": "TWH Launcher",
+  "description": "TWH Launcher – Android Cyber Security Smart Launcher with MYRA AI, Cyber Radar, Wi-Fi & Bluetooth Scanner, Termux Terminal, and 5 Cyberpunk Themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
